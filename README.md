@@ -2,9 +2,9 @@
 
 Hi, this is my Python learning project. I started it as a lab while working through *Automate the Boring Stuff with Python* by Al Sweigart. I use the chapter exercises to practise Python one topic at a time.
 
-## Learning with AI
+## Learning approach
 
-I work alongside AI as a learning assistant. I ask questions, get explanations, review code, and test suggestions. My goal is to understand what the code does, learn how to work well with AI, and build useful AI-native skills.
+I use AI tools to ask questions, review suggestions, and help me understand code. I check the results and use the project to practise the book’s topics.
 
 ## What's in this project?
 
